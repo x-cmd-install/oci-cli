@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 98984541,
       "digest": "sha256:a03a69a26bbb6d355696aff37a127dd409927f315db8fa3c06a8f6cdea9675a2",
-      "download_count": 3,
+      "download_count": 6,
       "created_at": "2026-11-27T13:14:26Z",
       "updated_at": "2026-11-27T13:14:30Z",
       "browser_download_url": "https://github.com/oracle/oci-cli/releases/download/v3.97.1/oci-cli-3.97.1-Oracle-Linux-8-Offline.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 79425266,
       "digest": "sha256:7d9ca8c05e641623c882b0b3c4ed4803a637c6ca9f6f06bccb1e2002ec876be8",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-11-27T13:14:46Z",
       "updated_at": "2026-11-27T13:14:50Z",
       "browser_download_url": "https://github.com/oracle/oci-cli/releases/download/v3.97.1/oci-cli-3.97.1-Ubuntu-22.04-Offline.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 59704144,
       "digest": "sha256:3b186f46ba7e3ebb345adfca2d1e65823007555f17fd4903d64b40b2e9f857ab",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-11-27T13:14:23Z",
       "updated_at": "2026-11-27T13:14:26Z",
       "browser_download_url": "https://github.com/oracle/oci-cli/releases/download/v3.97.1/oci-cli-3.97.1-Windows-Server-2016-Offline.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 59704144,
       "digest": "sha256:65a3764966d8eaefba30e3884a67e5df15eed710373ac3c01d58fc80172061c6",
-      "download_count": 15,
+      "download_count": 26,
       "created_at": "2026-11-27T13:14:51Z",
       "updated_at": "2026-11-27T13:14:54Z",
       "browser_download_url": "https://github.com/oracle/oci-cli/releases/download/v3.97.1/oci-cli-3.97.1-Windows-Server-2019-Offline.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 135007034,
       "digest": "sha256:94a6cbbff244b678e2be873e3ae8235ed68507807f6f5763289507011822971b",
-      "download_count": 139,
+      "download_count": 162,
       "created_at": "2026-11-25T10:26:39Z",
       "updated_at": "2026-11-25T10:26:45Z",
       "browser_download_url": "https://github.com/oracle/oci-cli/releases/download/v3.97.1/oci-cli-3.97.1.zip"
