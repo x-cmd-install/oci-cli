@@ -38,7 +38,7 @@ Total: **744,944** lines of code across **2802** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 709 · **Forks**: 237 · **Open issues**: 534 · **Contributors**: 1,506
+- **Stars**: 711 · **Forks**: 237 · **Open issues**: 534 · **Contributors**: 1,506
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **744,944** lines of code across **2802** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 4 | 6 | 2 | 0 | 2 | 5 |
-| last60d | 2026-09-30 | 7 | 9 | 2 | 0 | 6 | 8 |
-| 90d | 2026-08-31 | 12 | 14 | 2 | 1 | 7 | 13 |
-| last180d | 2026-06-02 | 25 | 26 | 4 | 2 | 21 | 26 |
-| 360d | 2025-12-04 | 48 | 60 | 11 | 15 | 35 | 59 |
-| last720d | 2024-12-09 | 95 | 111 | 20 | 41 | 69 | 222 |
+| 30d | 2026-10-31 | 4 | 6 | 1 | 0 | 2 | 5 |
+| last60d | 2026-10-01 | 7 | 9 | 2 | 0 | 6 | 8 |
+| 90d | 2026-09-01 | 12 | 13 | 2 | 1 | 7 | 13 |
+| last180d | 2026-06-03 | 24 | 26 | 3 | 2 | 20 | 26 |
+| 360d | 2025-12-05 | 48 | 60 | 11 | 14 | 35 | 59 |
+| last720d | 2024-12-10 | 95 | 110 | 20 | 41 | 69 | 222 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for oci-cli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:55:23Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:46:12Z._
