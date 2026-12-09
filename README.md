@@ -14,13 +14,13 @@ x install oci-cli
 
 ## Code insight
 
-Total: **744,944** lines of code across **2802** files in the top 5 languages.
+Total: **745,853** lines of code across **2804** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 647,516 | 23,715 | 118,011 | 2618 |
+| Python | 648,351 | 23,748 | 118,135 | 2620 |
 | Yaml | 77,682 | 0 | 0 | 35 |
-| ReStructuredText | 13,654 | 0 | 6,921 | 5 |
+| ReStructuredText | 13,728 | 0 | 6,969 | 5 |
 | Sh | 4,330 | 2,393 | 1,354 | 87 |
 | Json | 1,224 | 0 | 10 | 57 |
 
@@ -32,41 +32,34 @@ Total: **744,944** lines of code across **2802** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v3.97.1` (2026-11-25)
-- **Last commit**: 2026-11-25
-- **Assets in release**: 8
+- **Latest**: `v3.98.0` (2026-12-08)
+- **Last commit**: 2026-12-08
+- **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 716 · **Forks**: 237 · **Open issues**: 534 · **Contributors**: 1,506
+- **Stars**: 716 · **Forks**: 238 · **Open issues**: 534 · **Contributors**: 1,507
 
 ## Totals (cumulative)
 
-- **Releases**: 405 · **Merged PRs**: 466 · **Open PRs**: 26 · **Closed issues**: 359 · **Open issues**: 175 · **Commits**: 921
+- **Releases**: 406 · **Merged PRs**: 467 · **Open PRs**: 26 · **Closed issues**: 359 · **Open issues**: 175 · **Commits**: 923
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 3 | 5 | 1 | 0 | 2 | 3 |
-| last60d | 2026-10-09 | 6 | 8 | 2 | 0 | 6 | 7 |
-| 90d | 2026-09-09 | 10 | 12 | 2 | 1 | 7 | 12 |
-| last180d | 2026-06-11 | 23 | 25 | 3 | 2 | 18 | 25 |
-| 360d | 2025-12-13 | 47 | 59 | 11 | 12 | 35 | 55 |
-| last720d | 2024-12-18 | 93 | 109 | 20 | 41 | 68 | 218 |
+| 30d | 2026-11-09 | 4 | 6 | 1 | 0 | 2 | 0 |
+| last60d | 2026-10-10 | 7 | 9 | 2 | 0 | 6 | 0 |
+| 90d | 2026-09-10 | 11 | 13 | 2 | 1 | 7 | 0 |
+| last180d | 2026-06-12 | 24 | 26 | 3 | 2 | 18 | 0 |
+| 360d | 2025-12-14 | 48 | 60 | 11 | 12 | 35 | 0 |
+| last720d | 2024-12-19 | 94 | 110 | 20 | 41 | 68 | 220 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [oci-cli-3.97.1-Oracle-Linux-8-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.97.1/oci-cli-3.97.1-Oracle-Linux-8-Offline.zip) | 94.4 MiB | `other` |
-| [oci-cli-3.97.1-Oracle-Linux-9-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.97.1/oci-cli-3.97.1-Oracle-Linux-9-Offline.zip) | 84.2 MiB | `other` |
-| [oci-cli-3.97.1-Ubuntu-20.04-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.97.1/oci-cli-3.97.1-Ubuntu-20.04-Offline.zip) | 75.7 MiB | `other` |
-| [oci-cli-3.97.1-Ubuntu-22.04-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.97.1/oci-cli-3.97.1-Ubuntu-22.04-Offline.zip) | 75.7 MiB | `other` |
-| [oci-cli-3.97.1-Ubuntu-26.04-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.97.1/oci-cli-3.97.1-Ubuntu-26.04-Offline.zip) | 75.7 MiB | `other` |
-| [oci-cli-3.97.1-Windows-Server-2016-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.97.1/oci-cli-3.97.1-Windows-Server-2016-Offline.zip) | 56.9 MiB | `native/win/x64` |
-| [oci-cli-3.97.1-Windows-Server-2019-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.97.1/oci-cli-3.97.1-Windows-Server-2019-Offline.zip) | 56.9 MiB | `native/win/x64` |
-| [oci-cli-3.97.1.zip](https://github.com/oracle/oci-cli/releases/download/v3.97.1/oci-cli-3.97.1.zip) | 128.8 MiB | `other` |
+| [oci-cli-3.98.0.zip](https://github.com/oracle/oci-cli/releases/download/v3.98.0/oci-cli-3.98.0.zip) | 130.6 MiB | `other` |
 
 ## Improve this data
 
@@ -77,4 +70,4 @@ Install metadata for oci-cli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T13:03:42Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:23:42Z._

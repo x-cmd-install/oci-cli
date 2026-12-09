@@ -14,13 +14,13 @@ x install oci-cli
 
 ## 代码洞察
 
-合计: **744,944** 行代码（覆盖前 5 种语言、共 **2802** 个文件）。
+合计: **745,853** 行代码（覆盖前 5 种语言、共 **2804** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 647,516 | 23,715 | 118,011 | 2618 |
+| Python | 648,351 | 23,748 | 118,135 | 2620 |
 | Yaml | 77,682 | 0 | 0 | 35 |
-| ReStructuredText | 13,654 | 0 | 6,921 | 5 |
+| ReStructuredText | 13,728 | 0 | 6,969 | 5 |
 | Sh | 4,330 | 2,393 | 1,354 | 87 |
 | Json | 1,224 | 0 | 10 | 57 |
 
@@ -32,41 +32,34 @@ x install oci-cli
 
 ## 发布
 
-- **最新版本**: `v3.97.1` (2026-11-25)
-- **最近提交**: 2026-11-25
-- **Release 含资产**: 8 个
+- **最新版本**: `v3.98.0` (2026-12-08)
+- **最近提交**: 2026-12-08
+- **Release 含资产**: 1 个
 
 ## 流行度
 
-- **Star**: 716 · **Fork**: 237 · **开放 issue**: 534 · **贡献者**: 1,506
+- **Star**: 716 · **Fork**: 238 · **开放 issue**: 534 · **贡献者**: 1,507
 
 ## 累计统计
 
-- **发布数**: 405 · **已合并 PR**: 466 · **开放 PR**: 26 · **已关闭 issue**: 359 · **开放 issue**: 175 · **提交数**: 921
+- **发布数**: 406 · **已合并 PR**: 467 · **开放 PR**: 26 · **已关闭 issue**: 359 · **开放 issue**: 175 · **提交数**: 923
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 3 | 5 | 1 | 0 | 2 | 3 |
-| last60d | 2026-10-09 | 6 | 8 | 2 | 0 | 6 | 7 |
-| 90d | 2026-09-09 | 10 | 12 | 2 | 1 | 7 | 12 |
-| last180d | 2026-06-11 | 23 | 25 | 3 | 2 | 18 | 25 |
-| 360d | 2025-12-13 | 47 | 59 | 11 | 12 | 35 | 55 |
-| last720d | 2024-12-18 | 93 | 109 | 20 | 41 | 68 | 218 |
+| 30d | 2026-11-09 | 4 | 6 | 1 | 0 | 2 | 0 |
+| last60d | 2026-10-10 | 7 | 9 | 2 | 0 | 6 | 0 |
+| 90d | 2026-09-10 | 11 | 13 | 2 | 1 | 7 | 0 |
+| last180d | 2026-06-12 | 24 | 26 | 3 | 2 | 18 | 0 |
+| 360d | 2025-12-14 | 48 | 60 | 11 | 12 | 35 | 0 |
+| last720d | 2024-12-19 | 94 | 110 | 20 | 41 | 68 | 220 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [oci-cli-3.97.1-Oracle-Linux-8-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.97.1/oci-cli-3.97.1-Oracle-Linux-8-Offline.zip) | 94.4 MiB | `other` |
-| [oci-cli-3.97.1-Oracle-Linux-9-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.97.1/oci-cli-3.97.1-Oracle-Linux-9-Offline.zip) | 84.2 MiB | `other` |
-| [oci-cli-3.97.1-Ubuntu-20.04-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.97.1/oci-cli-3.97.1-Ubuntu-20.04-Offline.zip) | 75.7 MiB | `other` |
-| [oci-cli-3.97.1-Ubuntu-22.04-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.97.1/oci-cli-3.97.1-Ubuntu-22.04-Offline.zip) | 75.7 MiB | `other` |
-| [oci-cli-3.97.1-Ubuntu-26.04-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.97.1/oci-cli-3.97.1-Ubuntu-26.04-Offline.zip) | 75.7 MiB | `other` |
-| [oci-cli-3.97.1-Windows-Server-2016-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.97.1/oci-cli-3.97.1-Windows-Server-2016-Offline.zip) | 56.9 MiB | `native/win/x64` |
-| [oci-cli-3.97.1-Windows-Server-2019-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.97.1/oci-cli-3.97.1-Windows-Server-2019-Offline.zip) | 56.9 MiB | `native/win/x64` |
-| [oci-cli-3.97.1.zip](https://github.com/oracle/oci-cli/releases/download/v3.97.1/oci-cli-3.97.1.zip) | 128.8 MiB | `other` |
+| [oci-cli-3.98.0.zip](https://github.com/oracle/oci-cli/releases/download/v3.98.0/oci-cli-3.98.0.zip) | 130.6 MiB | `other` |
 
 ## 改进这些数据
 
@@ -77,4 +70,4 @@ oci-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261208.yml` · 2026-12-08T13:03:42Z._
+_数据快照: `data/card/261209.yml` · 2026-12-09T12:23:42Z._
