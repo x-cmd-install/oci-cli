@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 136911947,
       "digest": "sha256:808d4a9a36fd999101c1c0a81574d5d487cb04dd7d3a112013dad7fa0357d76a",
-      "download_count": 85,
+      "download_count": 160,
       "created_at": "2026-12-08T15:24:09Z",
       "updated_at": "2026-12-08T15:24:15Z",
       "browser_download_url": "https://github.com/oracle/oci-cli/releases/download/v3.98.0/oci-cli-3.98.0.zip"
