@@ -34,11 +34,11 @@ x install oci-cli
 
 - **最新版本**: `v3.98.0` (2026-12-08)
 - **最近提交**: 2026-12-08
-- **Release 含资产**: 1 个
+- **Release 含资产**: 9 个
 
 ## 流行度
 
-- **Star**: 716 · **Fork**: 238 · **开放 issue**: 534 · **贡献者**: 1,509
+- **Star**: 717 · **Fork**: 238 · **开放 issue**: 534 · **贡献者**: 1,510
 
 ## 累计统计
 
@@ -48,17 +48,25 @@ x install oci-cli
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 4 | 4 | 0 | 0 | 1 | 4 |
-| last60d | 2026-10-11 | 7 | 9 | 2 | 0 | 6 | 8 |
-| 90d | 2026-09-11 | 11 | 13 | 2 | 1 | 7 | 13 |
-| last180d | 2026-06-13 | 24 | 26 | 3 | 2 | 18 | 26 |
-| 360d | 2025-12-15 | 48 | 60 | 11 | 12 | 35 | 56 |
-| last720d | 2024-12-20 | 94 | 110 | 20 | 40 | 68 | 220 |
+| 30d | 2026-11-11 | 3 | 4 | 0 | 0 | 1 | 4 |
+| last60d | 2026-10-12 | 7 | 9 | 2 | 0 | 6 | 8 |
+| 90d | 2026-09-12 | 11 | 13 | 2 | 0 | 7 | 13 |
+| last180d | 2026-06-14 | 24 | 26 | 3 | 2 | 18 | 26 |
+| 360d | 2025-12-16 | 48 | 59 | 11 | 11 | 35 | 56 |
+| last720d | 2024-12-21 | 94 | 109 | 20 | 40 | 68 | 220 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
+| [oci-cli-3.98.0-Oracle-Linux-10-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.98.0/oci-cli-3.98.0-Oracle-Linux-10-Offline.zip) | 84.4 MiB | `other` |
+| [oci-cli-3.98.0-Oracle-Linux-8-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.98.0/oci-cli-3.98.0-Oracle-Linux-8-Offline.zip) | 94.5 MiB | `other` |
+| [oci-cli-3.98.0-Oracle-Linux-9-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.98.0/oci-cli-3.98.0-Oracle-Linux-9-Offline.zip) | 84.4 MiB | `other` |
+| [oci-cli-3.98.0-Ubuntu-20.04-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.98.0/oci-cli-3.98.0-Ubuntu-20.04-Offline.zip) | 75.8 MiB | `other` |
+| [oci-cli-3.98.0-Ubuntu-22.04-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.98.0/oci-cli-3.98.0-Ubuntu-22.04-Offline.zip) | 75.8 MiB | `other` |
+| [oci-cli-3.98.0-Ubuntu-26.04-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.98.0/oci-cli-3.98.0-Ubuntu-26.04-Offline.zip) | 75.8 MiB | `other` |
+| [oci-cli-3.98.0-Windows-Server-2016-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.98.0/oci-cli-3.98.0-Windows-Server-2016-Offline.zip) | 57.0 MiB | `native/win/x64` |
+| [oci-cli-3.98.0-Windows-Server-2019-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.98.0/oci-cli-3.98.0-Windows-Server-2019-Offline.zip) | 57.0 MiB | `native/win/x64` |
 | [oci-cli-3.98.0.zip](https://github.com/oracle/oci-cli/releases/download/v3.98.0/oci-cli-3.98.0.zip) | 130.6 MiB | `other` |
 
 ## 改进这些数据
@@ -70,4 +78,4 @@ oci-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T15:12:24Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T16:33:37Z._
