@@ -1,29 +1,3 @@
-- repo: fedora_41
-  subrepo: updates
-  srcname: oci-cli
-  binnames:
-    - oci-cli
-  visiblename: oci-cli
-  version: 3.49.3
-  origversion: 3.49.3-1.fc41
-  status: outdated
-  summary: Command Line Interface for Oracle Cloud Infrastructure
-  licenses:
-    - UPL-1.0
-  categories:
-    - Unspecified
-- repo: nix_stable_24_05
-  srcname: oci-cli
-  visiblename: oci-cli
-  version: 3.14.0
-  origversion: null
-  status: outdated
-  summary: Command Line Interface for Oracle Cloud Infrastructure
-  maintainers:
-    - ilian@tuta.io
-  licenses:
-    - Apache-2.0
-    - UPL-1.0
 - repo: alpine_3_19
   subrepo: community
   srcname: oci-cli
@@ -115,20 +89,6 @@
     - dunk@denkimushi.com
   licenses:
     - UPL-1.0 OR Apache-2.0
-- repo: fedora_41
-  subrepo: release
-  srcname: oci-cli
-  binnames:
-    - oci-cli
-  visiblename: oci-cli
-  version: 3.48.1
-  origversion: 3.48.1-1.fc41
-  status: legacy
-  summary: Command Line Interface for Oracle Cloud Infrastructure
-  licenses:
-    - UPL-1.0
-  categories:
-    - Unspecified
 - repo: alpine_3_22
   subrepo: community
   srcname: oci-cli
@@ -188,6 +148,32 @@
   visiblename: oci-cli-pyc
   version: 3.77.0
   origversion: 3.77.0-r0
+  status: outdated
+  summary: Precompiled Python bytecode for oci-cli
+  maintainers:
+    - dunk@denkimushi.com
+  licenses:
+    - UPL-1.0 OR Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: oci-cli
+  binname: oci-cli
+  visiblename: oci-cli
+  version: 3.90.0
+  origversion: 3.90.0-r0
+  status: outdated
+  summary: Oracle Cloud Infrastructure CLI
+  maintainers:
+    - dunk@denkimushi.com
+  licenses:
+    - UPL-1.0 OR Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: oci-cli
+  binname: oci-cli-pyc
+  visiblename: oci-cli-pyc
+  version: 3.90.0
+  origversion: 3.90.0-r0
   status: outdated
   summary: Precompiled Python bytecode for oci-cli
   maintainers:
@@ -224,8 +210,8 @@
   srcname: oci-cli
   binname: oci-cli
   visiblename: oci-cli
-  version: 3.97.1
-  origversion: 3.97.1-1
+  version: 3.98.0
+  origversion: 3.98.0-1
   status: newest
   summary: Command line interface for Oracle Cloud Infrastructure
   maintainers:
@@ -261,6 +247,34 @@
   visiblename: oci-cli
   version: 3.49.1
   origversion: 3.49.1-2.fc40
+  status: outdated
+  summary: Command Line Interface for Oracle Cloud Infrastructure
+  licenses:
+    - UPL-1.0
+  categories:
+    - Unspecified
+- repo: fedora_41
+  subrepo: release
+  srcname: oci-cli
+  binnames:
+    - oci-cli
+  visiblename: oci-cli
+  version: 3.48.1
+  origversion: 3.48.1-1.fc41
+  status: legacy
+  summary: Command Line Interface for Oracle Cloud Infrastructure
+  licenses:
+    - UPL-1.0
+  categories:
+    - Unspecified
+- repo: fedora_41
+  subrepo: updates
+  srcname: oci-cli
+  binnames:
+    - oci-cli
+  visiblename: oci-cli
+  version: 3.49.3
+  origversion: 3.49.3-1.fc41
   status: outdated
   summary: Command Line Interface for Oracle Cloud Infrastructure
   licenses:
@@ -354,7 +368,7 @@
 - repo: homebrew
   srcname: oci-cli
   visiblename: oci-cli
-  version: 3.97.1
+  version: 3.98.0
   origversion: null
   status: newest
   summary: Oracle Cloud Infrastructure CLI
@@ -380,6 +394,18 @@
     - Apache-2
   categories:
     - net
+- repo: nix_stable_24_05
+  srcname: oci-cli
+  visiblename: oci-cli
+  version: 3.14.0
+  origversion: null
+  status: outdated
+  summary: Command Line Interface for Oracle Cloud Infrastructure
+  maintainers:
+    - ilian@tuta.io
+  licenses:
+    - Apache-2.0
+    - UPL-1.0
 - repo: nix_stable_24_11
   srcname: oci-cli
   visiblename: oci-cli
@@ -444,7 +470,7 @@
 - repo: nix_unstable
   srcname: oci-cli
   visiblename: oci-cli
-  version: 3.96.3
+  version: 3.97.1
   origversion: null
   status: outdated
   summary: Command Line Interface for Oracle Cloud Infrastructure
@@ -478,7 +504,7 @@
   srcname: oci-cli
   binname: oci-cli
   visiblename: oci-cli
-  version: 3.97.1
+  version: 3.98.0
   origversion: null
   status: newest
   summary: Command line interface for Oracle Cloud Infrastructure
