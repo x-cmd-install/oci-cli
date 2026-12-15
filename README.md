@@ -14,13 +14,13 @@ x install oci-cli
 
 ## Code insight
 
-Total: **745,853** lines of code across **2804** files in the top 5 languages.
+Total: **746,616** lines of code across **2801** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 648,351 | 23,748 | 118,135 | 2620 |
+| Python | 649,033 | 23,754 | 118,300 | 2617 |
 | Yaml | 77,682 | 0 | 0 | 35 |
-| ReStructuredText | 13,728 | 0 | 6,969 | 5 |
+| ReStructuredText | 13,809 | 0 | 7,003 | 5 |
 | Sh | 4,330 | 2,393 | 1,354 | 87 |
 | Json | 1,224 | 0 | 10 | 57 |
 
@@ -32,42 +32,34 @@ Total: **745,853** lines of code across **2804** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v3.98.0` (2026-12-08)
-- **Last commit**: 2026-12-08
-- **Assets in release**: 9
+- **Latest**: `v3.99.0` (2026-12-15)
+- **Last commit**: 2026-12-15
+- **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 721 · **Forks**: 238 · **Open issues**: 534 · **Contributors**: 1,510
+- **Stars**: 721 · **Forks**: 239 · **Open issues**: 534 · **Contributors**: 1,511
 
 ## Totals (cumulative)
 
-- **Releases**: 406 · **Merged PRs**: 467 · **Open PRs**: 26 · **Closed issues**: 359 · **Open issues**: 175 · **Commits**: 923
+- **Releases**: 407 · **Merged PRs**: 468 · **Open PRs**: 27 · **Closed issues**: 359 · **Open issues**: 175 · **Commits**: 925
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 3 | 4 | 0 | 0 | 1 | 3 |
-| last60d | 2026-10-15 | 6 | 8 | 2 | 0 | 4 | 7 |
-| 90d | 2026-09-15 | 11 | 12 | 2 | 0 | 7 | 12 |
-| last180d | 2026-06-17 | 23 | 25 | 3 | 2 | 18 | 25 |
-| 360d | 2025-12-19 | 46 | 56 | 11 | 11 | 35 | 56 |
-| last720d | 2024-12-24 | 93 | 108 | 20 | 40 | 68 | 218 |
+| 30d | 2026-11-15 | 4 | 5 | 1 | 0 | 1 | 4 |
+| last60d | 2026-10-16 | 7 | 9 | 3 | 0 | 4 | 8 |
+| 90d | 2026-09-16 | 11 | 13 | 3 | 0 | 6 | 13 |
+| last180d | 2026-06-18 | 24 | 26 | 4 | 2 | 18 | 26 |
+| 360d | 2025-12-20 | 47 | 57 | 12 | 11 | 35 | 57 |
+| last720d | 2024-12-25 | 94 | 109 | 21 | 40 | 68 | 217 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [oci-cli-3.98.0-Oracle-Linux-10-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.98.0/oci-cli-3.98.0-Oracle-Linux-10-Offline.zip) | 84.4 MiB | `other` |
-| [oci-cli-3.98.0-Oracle-Linux-8-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.98.0/oci-cli-3.98.0-Oracle-Linux-8-Offline.zip) | 94.5 MiB | `other` |
-| [oci-cli-3.98.0-Oracle-Linux-9-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.98.0/oci-cli-3.98.0-Oracle-Linux-9-Offline.zip) | 84.4 MiB | `other` |
-| [oci-cli-3.98.0-Ubuntu-20.04-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.98.0/oci-cli-3.98.0-Ubuntu-20.04-Offline.zip) | 75.8 MiB | `other` |
-| [oci-cli-3.98.0-Ubuntu-22.04-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.98.0/oci-cli-3.98.0-Ubuntu-22.04-Offline.zip) | 75.8 MiB | `other` |
-| [oci-cli-3.98.0-Ubuntu-26.04-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.98.0/oci-cli-3.98.0-Ubuntu-26.04-Offline.zip) | 75.8 MiB | `other` |
-| [oci-cli-3.98.0-Windows-Server-2016-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.98.0/oci-cli-3.98.0-Windows-Server-2016-Offline.zip) | 57.0 MiB | `native/win/x64` |
-| [oci-cli-3.98.0-Windows-Server-2019-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.98.0/oci-cli-3.98.0-Windows-Server-2019-Offline.zip) | 57.0 MiB | `native/win/x64` |
-| [oci-cli-3.98.0.zip](https://github.com/oracle/oci-cli/releases/download/v3.98.0/oci-cli-3.98.0.zip) | 130.6 MiB | `other` |
+| [oci-cli-3.99.0.zip](https://github.com/oracle/oci-cli/releases/download/v3.99.0/oci-cli-3.99.0.zip) | 130.8 MiB | `other` |
 
 ## Improve this data
 
@@ -78,4 +70,4 @@ Install metadata for oci-cli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:12:32Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:14:22Z._
