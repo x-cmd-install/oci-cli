@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 137104560,
       "digest": "sha256:beb0ccdf7e01161bb9099db21425d842400f92b16e67d3c10c9f5fead348161d",
-      "download_count": 24,
+      "download_count": 79,
       "created_at": "2026-12-15T10:26:33Z",
       "updated_at": "2026-12-15T10:26:38Z",
       "browser_download_url": "https://github.com/oracle/oci-cli/releases/download/v3.99.0/oci-cli-3.99.0.zip"
