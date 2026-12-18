@@ -34,11 +34,11 @@ Total: **746,616** lines of code across **2801** files in the top 5 languages.
 
 - **Latest**: `v3.99.0` (2026-12-15)
 - **Last commit**: 2026-12-15
-- **Assets in release**: 1
+- **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 722 · **Forks**: 240 · **Open issues**: 537 · **Contributors**: 1,510
+- **Stars**: 722 · **Forks**: 240 · **Open issues**: 537 · **Contributors**: 1,511
 
 ## Totals (cumulative)
 
@@ -48,17 +48,25 @@ Total: **746,616** lines of code across **2801** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 4 | 4 | 4 | 0 | 4 | 4 |
-| last60d | 2026-10-18 | 7 | 9 | 6 | 0 | 7 | 8 |
-| 90d | 2026-09-18 | 11 | 13 | 6 | 0 | 9 | 13 |
-| last180d | 2026-06-20 | 24 | 26 | 7 | 2 | 21 | 26 |
-| 360d | 2025-12-22 | 47 | 57 | 15 | 11 | 38 | 57 |
-| last720d | 2024-12-27 | 94 | 109 | 24 | 40 | 70 | 217 |
+| 30d | 2026-11-18 | 3 | 4 | 4 | 0 | 4 | 4 |
+| last60d | 2026-10-19 | 7 | 9 | 6 | 0 | 7 | 8 |
+| 90d | 2026-09-19 | 11 | 13 | 6 | 0 | 9 | 13 |
+| last180d | 2026-06-21 | 24 | 26 | 7 | 2 | 21 | 26 |
+| 360d | 2025-12-23 | 47 | 57 | 15 | 11 | 38 | 57 |
+| last720d | 2024-12-28 | 94 | 109 | 24 | 40 | 70 | 217 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
+| [oci-cli-3.99.0-Oracle-Linux-10-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.99.0/oci-cli-3.99.0-Oracle-Linux-10-Offline.zip) | 84.7 MiB | `other` |
+| [oci-cli-3.99.0-Oracle-Linux-8-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.99.0/oci-cli-3.99.0-Oracle-Linux-8-Offline.zip) | 94.9 MiB | `other` |
+| [oci-cli-3.99.0-Oracle-Linux-9-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.99.0/oci-cli-3.99.0-Oracle-Linux-9-Offline.zip) | 84.7 MiB | `other` |
+| [oci-cli-3.99.0-Ubuntu-20.04-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.99.0/oci-cli-3.99.0-Ubuntu-20.04-Offline.zip) | 76.2 MiB | `other` |
+| [oci-cli-3.99.0-Ubuntu-22.04-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.99.0/oci-cli-3.99.0-Ubuntu-22.04-Offline.zip) | 76.2 MiB | `other` |
+| [oci-cli-3.99.0-Ubuntu-26.04-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.99.0/oci-cli-3.99.0-Ubuntu-26.04-Offline.zip) | 76.2 MiB | `other` |
+| [oci-cli-3.99.0-Windows-Server-2016-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.99.0/oci-cli-3.99.0-Windows-Server-2016-Offline.zip) | 57.3 MiB | `native/win/x64` |
+| [oci-cli-3.99.0-Windows-Server-2019-Offline.zip](https://github.com/oracle/oci-cli/releases/download/v3.99.0/oci-cli-3.99.0-Windows-Server-2019-Offline.zip) | 57.3 MiB | `native/win/x64` |
 | [oci-cli-3.99.0.zip](https://github.com/oracle/oci-cli/releases/download/v3.99.0/oci-cli-3.99.0.zip) | 130.8 MiB | `other` |
 
 ## Improve this data
@@ -70,4 +78,4 @@ Install metadata for oci-cli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T09:56:56Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:21:31Z._
