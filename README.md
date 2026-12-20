@@ -48,12 +48,12 @@ Total: **746,616** lines of code across **2801** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 3 | 4 | 4 | 0 | 4 | 4 |
-| last60d | 2026-10-20 | 7 | 8 | 6 | 0 | 7 | 8 |
-| 90d | 2026-09-20 | 11 | 13 | 6 | 0 | 9 | 13 |
-| last180d | 2026-06-22 | 24 | 26 | 7 | 2 | 21 | 26 |
-| 360d | 2025-12-24 | 47 | 57 | 15 | 11 | 38 | 57 |
-| last720d | 2024-12-29 | 94 | 109 | 24 | 40 | 70 | 217 |
+| 30d | 2026-11-20 | 3 | 4 | 4 | 0 | 4 | 2 |
+| last60d | 2026-10-21 | 6 | 8 | 6 | 0 | 7 | 8 |
+| 90d | 2026-09-21 | 11 | 13 | 6 | 0 | 9 | 12 |
+| last180d | 2026-06-23 | 24 | 25 | 7 | 2 | 21 | 25 |
+| 360d | 2025-12-25 | 47 | 57 | 15 | 11 | 38 | 57 |
+| last720d | 2024-12-30 | 94 | 109 | 24 | 40 | 70 | 217 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for oci-cli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:41:17Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:40:42Z._
