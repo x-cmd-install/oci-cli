@@ -38,7 +38,7 @@ Total: **751,186** lines of code across **2802** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 724 · **Forks**: 240 · **Open issues**: 538 · **Contributors**: 1,517
+- **Stars**: 725 · **Forks**: 240 · **Open issues**: 538 · **Contributors**: 1,517
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **751,186** lines of code across **2802** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 4 | 3 | 4 | 0 | 4 | 3 |
-| last60d | 2026-10-26 | 7 | 9 | 6 | 0 | 7 | 9 |
-| 90d | 2026-09-26 | 11 | 13 | 6 | 0 | 10 | 13 |
-| last180d | 2026-06-28 | 24 | 26 | 7 | 2 | 22 | 26 |
-| 360d | 2025-12-30 | 48 | 58 | 15 | 11 | 39 | 58 |
-| last720d | 2025-01-04 | 95 | 110 | 24 | 39 | 70 | 219 |
+| 30d | 2026-11-26 | 3 | 3 | 4 | 0 | 4 | 3 |
+| last60d | 2026-10-27 | 7 | 9 | 6 | 0 | 7 | 9 |
+| 90d | 2026-09-27 | 11 | 13 | 6 | 0 | 10 | 13 |
+| last180d | 2026-06-29 | 24 | 26 | 7 | 2 | 22 | 26 |
+| 360d | 2025-12-31 | 48 | 58 | 15 | 11 | 39 | 58 |
+| last720d | 2025-01-05 | 95 | 110 | 24 | 39 | 70 | 219 |
 
 ## Release assets
 
@@ -70,18 +70,6 @@ Total: **751,186** lines of code across **2802** files in the top 5 languages.
 | [oci-cli-3.99.1-Windows-Server-Installer.msi](https://github.com/oracle/oci-cli/releases/download/v3.99.1/oci-cli-3.99.1-Windows-Server-Installer.msi) | 38.7 MiB | `native/win/x64` |
 | [oci-cli-3.99.1.zip](https://github.com/oracle/oci-cli/releases/download/v3.99.1/oci-cli-3.99.1.zip) | 130.9 MiB | `other` |
 
-## Distribution status
-
-Reported by **42** distros on [repology.org](https://repology.org/project/oci-cli). **4** are ✅ on the latest upstream release, **34** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `3.99.1` | ✅ latest |
-| Fedora rawhide | `3.96.0` | ⚠️ outdated |
-| Nix unstable | `3.98.0` | ⚠️ outdated |
-| Alpine edge | `3.90.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `3.83.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for oci-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `oci-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -91,4 +79,4 @@ Install metadata for oci-cli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:48:42Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:30:49Z._
