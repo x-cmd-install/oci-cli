@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 89077045,
       "digest": "sha256:b167faeb9ff6132828dd121254d007f5d2e8cfb3e2c1dc77b92db530fc08514d",
-      "download_count": 31,
+      "download_count": 32,
       "created_at": "2026-12-23T13:02:46Z",
       "updated_at": "2026-12-23T13:02:50Z",
       "browser_download_url": "https://github.com/oracle/oci-cli/releases/download/v3.99.1/oci-cli-3.99.1-Oracle-Linux-10-Offline.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 89077045,
       "digest": "sha256:54661fabac1359c7830233d72279e14bbbb9b95ac6910c4dce74410d22dfdc3f",
-      "download_count": 36,
+      "download_count": 38,
       "created_at": "2026-12-23T13:03:13Z",
       "updated_at": "2026-12-23T13:03:22Z",
       "browser_download_url": "https://github.com/oracle/oci-cli/releases/download/v3.99.1/oci-cli-3.99.1-Oracle-Linux-9-Offline.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 80120818,
       "digest": "sha256:684213872f65ab8ade5fa98543a01abb24207c2e4c7100da3bc60f61016a2d56",
-      "download_count": 29,
+      "download_count": 30,
       "created_at": "2026-12-23T13:03:01Z",
       "updated_at": "2026-12-23T13:03:08Z",
       "browser_download_url": "https://github.com/oracle/oci-cli/releases/download/v3.99.1/oci-cli-3.99.1-Ubuntu-22.04-Offline.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 60313518,
       "digest": "sha256:4197d4f81094ae8634b742e480b6ac8f58406d6bef4bcba6d22a792373fdc0c8",
-      "download_count": 39,
+      "download_count": 41,
       "created_at": "2026-12-23T13:02:33Z",
       "updated_at": "2026-12-23T13:02:36Z",
       "browser_download_url": "https://github.com/oracle/oci-cli/releases/download/v3.99.1/oci-cli-3.99.1-Windows-Server-2019-Offline.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 40558592,
       "digest": "sha256:adf0ae29f3caff752af48a327ef515c74cd4346a36df4138b4d2acf2dbbc0c28",
-      "download_count": 1915,
+      "download_count": 2053,
       "created_at": "2026-12-23T13:03:08Z",
       "updated_at": "2026-12-23T13:03:13Z",
       "browser_download_url": "https://github.com/oracle/oci-cli/releases/download/v3.99.1/oci-cli-3.99.1-Windows-Server-Installer.msi"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 137280626,
       "digest": "sha256:7b2c99b54f3b7a408eeb0d334e2af812f984fa6dc84a4a065187d1313e76405a",
-      "download_count": 191,
+      "download_count": 201,
       "created_at": "2026-12-22T10:11:58Z",
       "updated_at": "2026-12-22T10:12:03Z",
       "browser_download_url": "https://github.com/oracle/oci-cli/releases/download/v3.99.1/oci-cli-3.99.1.zip"
